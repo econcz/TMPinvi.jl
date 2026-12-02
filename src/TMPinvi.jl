@@ -205,8 +205,8 @@ model, `S` is ignored (with a warning).
   Models](https://github.com/econcz/TMPinv.jl#reduced-block-wise-models).
 - `sweep_limit` (*Integer*, default = *100*): Maximum number of block sweeps
   in the reduced model (ignored in the full model). The sweeps stop when the
-  largest change of a cell between two sweeps is below `tolerance` · max(1,
-  max |x|); if this is not reached within `sweep_limit` sweeps, a warning is
+  largest change of a cell between two sweeps is below `tolerance` · max |x|
+  (`tolerance` for a zero table); if this is not reached within `sweep_limit` sweeps, a warning is
   issued and the last table is returned. The number of sweeps performed is
   `result.sweeps`.
 - `symmetric` (*Bool*, default = `false`): If `true`, enforces symmetry of

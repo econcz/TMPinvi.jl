@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## [Unreleased]
+
+### Fixed
+
+- Documentation of the trade panel (Example 1): the upper bounds are normal-approximation confidence limits of a mean (illustrative caps); the fitted tables of the two passes are compared cell by cell; the returned `data` keeps the observed values, which may lie above their caps; R² refers to all cells; the reduced model supports `r` = 1 only with more than one block (from TMPinv 5.0.1 and its ports).
+
 ## [1.0.0] – 2026-11-28
 
 The first release: a Julia port of rtmpinvi 3.0.0 (the methodology of pytmpinvi 5.0.0) on TMPinv.jl 1.0.0. The preparation of version 1.0.0 — code, tests and documentation — was assisted by Claude (Anthropic), an AI assistant.
