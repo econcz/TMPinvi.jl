@@ -8,6 +8,7 @@ All notable changes to this project are documented in this file. The format is b
 ### Fixed
 
 - Documentation of the trade panel (Example 1): the upper bounds are normal-approximation confidence limits of a mean (illustrative caps); the fitted tables of the two passes are compared cell by cell; the returned `data` keeps the observed values, which may lie above their caps; R² refers to all cells; the reduced model supports `r` = 1 only with more than one block (from TMPinv 5.0.1 and its ports).
+- Documentation: the sweeps of the reduced model converge toward a least-squares fit of the full problem if every block keeps the nonzero singular directions needed for its least-squares update (as with the default cutoff); with a cutoff `rcond`, applied to each block, the fit depends on the partition `reduced`. Found in a second external review.
 
 ## [1.0.0] – 2026-11-28
 
