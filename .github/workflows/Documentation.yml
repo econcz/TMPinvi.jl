@@ -23,6 +23,11 @@ jobs:
         with:
           version: '1'
       - uses: julia-actions/cache@v2
+      - name: Use the submitted TMPinv commit until registration
+        if: vars.TMPINV_REV != ''
+        env:
+          TMPINV_REV: ${{ vars.TMPINV_REV }}
+        run: julia --project=docs/ -e 'using Pkg; Pkg.add(url="https://github.com/econcz/TMPinv.jl.git", rev=ENV["TMPINV_REV"])'
       - name: Install dependencies
         run: julia --project=docs/ -e 'using Pkg; Pkg.instantiate()'
       - name: Build and deploy

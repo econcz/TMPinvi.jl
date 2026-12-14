@@ -1,6 +1,5 @@
 # TMPinvi.jl — Interactive Tabular Matrix Problems via Pseudoinverse Estimation
 
-[![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://econcz.github.io/TMPinvi.jl/stable/)
 [![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://econcz.github.io/TMPinvi.jl/dev/)
 [![CI](https://github.com/econcz/TMPinvi.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/econcz/TMPinvi.jl/actions/workflows/CI.yml?query=branch%3Amain)
 [![Coverage](https://codecov.io/gh/econcz/TMPinvi.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/econcz/TMPinvi.jl)
@@ -30,15 +29,15 @@ Pkg.add("SpecialFunctions")
 
 ## Documentation
 
-The [documentation](https://econcz.github.io/TMPinvi.jl/stable/) describes the method, the examples and every argument:
+The [development documentation](https://econcz.github.io/TMPinvi.jl/dev/) follows `main` and describes the method, the examples and every argument:
 
-- [How TMPinvi Works](https://econcz.github.io/TMPinvi.jl/stable/method/)
-- [Examples](https://econcz.github.io/TMPinvi.jl/stable/examples/)
-- [User Reference](https://econcz.github.io/TMPinvi.jl/stable/reference/)
-- [Troubleshooting and Limitations](https://econcz.github.io/TMPinvi.jl/stable/troubleshooting/)
-- [Differences and Changes](https://econcz.github.io/TMPinvi.jl/stable/versions/)
-- [Citing and License](https://econcz.github.io/TMPinvi.jl/stable/citing/)
-- [API](https://econcz.github.io/TMPinvi.jl/stable/api/) (docstrings)
+- [How TMPinvi Works](https://econcz.github.io/TMPinvi.jl/dev/method/)
+- [Examples](https://econcz.github.io/TMPinvi.jl/dev/examples/)
+- [User Reference](https://econcz.github.io/TMPinvi.jl/dev/reference/)
+- [Troubleshooting and Limitations](https://econcz.github.io/TMPinvi.jl/dev/troubleshooting/)
+- [Differences and Changes](https://econcz.github.io/TMPinvi.jl/dev/versions/)
+- [Citing and License](https://econcz.github.io/TMPinvi.jl/dev/citing/)
+- [API](https://econcz.github.io/TMPinvi.jl/dev/api/) (docstrings)
 
 ## Citing
 
