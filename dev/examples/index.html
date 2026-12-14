@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="referrer" content="no-referrer"/><title>Examples · TMPinvi.jl</title><meta name="title" content="Examples · TMPinvi.jl"/><meta property="og:title" content="Examples · TMPinvi.jl"/><meta property="twitter:title" content="Examples · TMPinvi.jl"/><meta name="description" content="Documentation for TMPinvi.jl."/><meta property="og:description" content="Documentation for TMPinvi.jl."/><meta property="twitter:description" content="Documentation for TMPinvi.jl."/><meta property="og:url" content="https://econcz.github.io/TMPinvi.jl/examples/"/><meta property="twitter:url" content="https://econcz.github.io/TMPinvi.jl/examples/"/><link rel="canonical" href="https://econcz.github.io/TMPinvi.jl/examples/"/><script data-outdated-warner src="../assets/warner.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.63.2/juliamono.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css" rel="stylesheet" type="text/css"/><script>documenterBaseURL=".."</script><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" data-main="../assets/documenter.js"></script><script src="../search_index.js"></script><script src="../siteinfo.js"></script><script src="../../versions.js"></script><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-mocha.css" data-theme-name="catppuccin-mocha"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-macchiato.css" data-theme-name="catppuccin-macchiato"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-frappe.css" data-theme-name="catppuccin-frappe"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/catppuccin-latte.css" data-theme-name="catppuccin-latte"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/documenter-dark.css" data-theme-name="documenter-dark" data-theme-primary-dark/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="../assets/themes/documenter-light.css" data-theme-name="documenter-light" data-theme-primary/><script src="../assets/themeswap.js"></script></head><body><div id="documenter"><nav class="docs-sidebar"><div class="docs-package-name"><span class="docs-autofit"><a href="../">TMPinvi.jl</a></span></div><button class="docs-search-query input is-rounded is-small is-clickable my-2 mx-auto py-1 px-2" id="documenter-search-query">Search docs (Ctrl + /)</button><ul class="docs-menu"><li><a class="tocitem" href="../">Home</a></li><li><a class="tocitem" href="../method/">How TMPinvi Works</a></li><li class="is-active"><a class="tocitem" href>Examples</a><ul class="internal"><li><a class="tocitem" href="#1-quick-example-completing-a-panel-of-trade-matrices"><span>1. Quick Example: Completing a Panel of Trade Matrices</span></a></li><li><a class="tocitem" href="#2-prior-cell-information-and-update"><span>2. Prior Cell Information and <code>update</code></span></a></li><li><a class="tocitem" href="#3-static-programmatic-and-callable-bounds"><span>3. Static, Programmatic and Callable Bounds</span></a></li><li><a class="tocitem" href="#4-pre-and-post-estimation-hooks"><span>4. Pre- and Post-Estimation Hooks</span></a></li><li><a class="tocitem" href="#5-replace_value-replaced-and-update"><span>5. <code>replace_value</code>, <code>replaced</code> and <code>update</code></span></a></li><li><a class="tocitem" href="#6-reduced-block-wise-models"><span>6. Reduced (Block-Wise) Models</span></a></li></ul></li><li><a class="tocitem" href="../reference/">User Reference</a></li><li><a class="tocitem" href="../troubleshooting/">Troubleshooting and Limitations</a></li><li><a class="tocitem" href="../versions/">Differences and Changes</a></li><li><a class="tocitem" href="../citing/">Citing and License</a></li><li><a class="tocitem" href="../api/">API</a></li></ul><div class="docs-version-selector field has-addons"><div class="control"><span class="docs-label button is-static is-size-7">Version</span></div><div class="docs-selector control is-expanded"><div class="select is-fullwidth is-size-7"><select id="documenter-version-selector"></select></div></div></div></nav><div class="docs-main"><header class="docs-navbar"><a class="docs-sidebar-button docs-navbar-link fa-solid fa-bars is-hidden-desktop" id="documenter-sidebar-button" href="#"></a><nav class="breadcrumb"><ul class="is-hidden-mobile"><li class="is-active"><a href>Examples</a></li></ul><ul class="is-hidden-tablet"><li class="is-active"><a href>Examples</a></li></ul></nav><div class="docs-right"><a class="docs-navbar-link" href="https://github.com/econcz/TMPinvi.jl" title="View the repository on GitHub"><span class="docs-icon fa-brands"></span><span class="docs-label is-hidden-touch">GitHub</span></a><a class="docs-navbar-link" href="https://github.com/econcz/TMPinvi.jl/blob/main/docs/src/examples.md" title="Edit source on GitHub"><span class="docs-icon fa-solid"></span></a><a class="docs-settings-button docs-navbar-link fa-solid fa-gear" id="documenter-settings-button" href="#" title="Settings"></a><a class="docs-article-toggle-button fa-solid fa-chevron-up" id="documenter-article-toggle-button" href="javascript:;" title="Collapse all docstrings"></a></div></header><article class="content" id="documenter-page"><h1 id="examples"><a class="docs-heading-anchor" href="#examples">Examples</a><a id="examples-1"></a><a class="docs-heading-anchor-permalink" href="#examples" title="Permalink"></a></h1><p>Each example below is self-contained; the output shown was produced by running it with TMPinvi.jl 1.0.0, TMPinv.jl 1.0.0 and CLSPModels.jl 1.0.0 (Julia 1.13.4, macOS arm64; the last digits of solver-dependent values may differ across platforms and solver versions). The random tables are drawn with <code>Random.Xoshiro</code> and differ from those of the rtmpinvi examples (R&#39;s random number generator) and of the pytmpinvi examples (NumPy&#39;s), so that the numbers below differ from theirs; on the random tables of the rtmpinvi examples, TMPinvi.jl gives the results of rtmpinvi (see <a href="../versions/#julia-specific-differences">Julia-Specific Differences</a>). The outputs were produced with Julia 1.13; Julia&#39;s random-number streams can also differ between Julia versions (e.g. 1.10), so the random data, and the outputs that depend on them, can differ there as well.</p><h2 id="1-quick-example-completing-a-panel-of-trade-matrices"><a class="docs-heading-anchor" href="#1-quick-example-completing-a-panel-of-trade-matrices">1. Quick Example: Completing a Panel of Trade Matrices</a><a id="1-quick-example-completing-a-panel-of-trade-matrices-1"></a><a class="docs-heading-anchor-permalink" href="#1-quick-example-completing-a-panel-of-trade-matrices" title="Permalink"></a></h2><p>A panel of ten 5 × 5 export matrices with a zero diagonal, about half of whose cells are observed, is completed year by year from the exports (<code>EX</code>, row totals), the imports (<code>IM</code>, column totals), the observed cells and regression-based upper bounds, in two passes.</p><pre><code class="language-julia hljs">using TMPinvi, LinearAlgebra, Random, Printf, SpecialFunctions
+
+# Reproducibility
+rng     = Xoshiro(123456789)
+
+iso2    = [&quot;CN&quot;, &quot;DE&quot;, &quot;JP&quot;, &quot;NL&quot;, &quot;US&quot;]
+n_years = 10
+year    = collect(2016:2016 + n_years - 1)
+m       = length(iso2)
+
+# Panel: one row per year and exporter, columns EX_CN ... EX_US, EX and IM
+panel_year = repeat(year; inner = m)
+panel_iso2 = repeat(iso2; outer = n_years)
+EXc     = fill(NaN, n_years * m, m)                       # EX_CN ... EX_US
+EX      = fill(NaN, n_years * m)
+IM      = fill(NaN, n_years * m)
+
+X_true  = Dict{Int, Matrix{Float64}}()
+
+# True transaction matrices (zero diagonal) and incomplete observations
+for (t, y) in enumerate(year)
+    scale = 1000.0 * 1.05^(t - 1)
+
+    X = scale .* rand(rng, m, m)
+    X[diagind(X)] .= 0.0
+
+    X_true[y] = copy(X)
+
+    rows     = panel_year .== y
+    EX[rows] = vec(sum(X; dims = 2))
+    IM[rows] = vec(sum(X; dims = 1))
+
+    X_obs = copy(X)
+    X_obs[rand(rng, m, m) .&gt; 0.5] .= NaN
+
+    EXc[rows, :] = X_obs
+end
+
+# Upper bounds: fitted mean + 1.95996 standard errors of a linear model by
+# country and year (EX_c ~ year * iso2, least squares on the observed cells)
+cv      = sqrt(2) * erfinv(0.95)                # 97.5% quantile of N(0, 1)
+dummy   = Float64.(panel_iso2 .== permutedims(iso2[2:end]))  # CN: base
+D       = [ones(n_years * m) panel_year dummy panel_year .* dummy]
+LB      = zeros(n_years * m, m)
+UB      = fill(NaN, n_years * m, m)
+for c in 1:m
+    obs  = .!isnan.(EXc[:, c])
+    Do   = D[obs, :]
+    G    = pinv(Do&#39; * Do)
+    beta = G * Do&#39; * EXc[obs, c]
+    s2   = sum(abs2, EXc[obs, c] - Do * beta) / (count(obs) - rank(Do))
+    se   = sqrt.(s2 .* vec(sum((D * G) .* D; dims = 2)))
+    ub   = D * beta .+ cv .* se
+    ub[ub .&lt; 0] .= NaN                          # NaN: no upper bound
+    UB[:, c] = ub
+end
+
+# Two passes of completion: pass 1 fills the missing cells, pass 2 refits the
+# completed tables
+EX_out  = copy(EXc)
+fits    = Dict{Tuple{Int, Int}, Tuple{String, Float64}}()
+x_fit   = Dict{Tuple{Int, Int}, Matrix{Float64}}()
+
+for step in 1:2
+    for y in year
+        idx = panel_year .== y
+
+        lb  = vec(permutedims(LB[idx, :]))      # row-major
+        ub  = vec(permutedims(UB[idx, :]))
+
+        fit = tmpinvi(
+            ival           = EX_out[idx, :],
+            ibounds        = [lb ub],           # (m * m) × 2, NaN = unbounded
+            b_row          = EX[idx],
+            b_col          = IM[idx],
+            zero_diagonal  = &quot;exact&quot;,           # x_kk = 0 via bounds
+            alpha          = 1.0,
+            update         = true,
+            postestimation = model -&gt; (fits[(step, y)] =
+                                           (model.status[&quot;step1&quot;], model.rho))
+        )
+
+        x_fit[(step, y)] = fit.x                # fitted table
+        EX_out[idx, :]   = fit.data             # completed data
+    end
+end
+
+# results: fitted x (pass 2) and completed data vs. the true tables
+tab(A, y) = A[panel_year .== y, :]
+Xt      = [X_true[y] for y in year]
+Xf      = [x_fit[(2, y)] for y in year]
+Xd      = [tab(EX_out, y) for y in year]
+miss    = [isnan.(tab(EXc, y)) for y in year]   # initially missing
+off     = [k .&amp; .!I(m) for k in miss]           # ... off-diagonal
+cells   = [trues(m, m) for _ in year]           # all cells
+
+sums(X, d) = maximum(maximum(abs.(sum(A; dims = d) .- sum(B; dims = d)))
+                     for (A, B) in zip(X, Xt))
+function r2(X, mask)
+    e = reduce(vcat, [A[k] for (A, k) in zip(X, mask)])
+    v = reduce(vcat, [A[k] for (A, k) in zip(Xt, mask)])
+    1 - sum(abs2, v - e) / sum(abs2, v .- sum(v) / length(v))
+end
+
+println(&quot;missing cells left in the completed data: &quot;,
+        sum(count(isnan, A) for A in Xd))
+for (name, X) in ((&quot;fitted x&quot;, Xf), (&quot;completed data&quot;, Xd))
+    @printf(&quot;%s: max |row sums - EX| = %.2e, max |col sums - IM| = %.2e\n&quot;,
+            name, sums(X, 2), sums(X, 1))
+end
+println(&quot;fitted x: min = &quot;, minimum(minimum.(Xf)), &quot;  max |diagonal| = &quot;,
+        maximum(maximum(abs.(diag(A))) for A in Xf))
+println(&quot;step 1 status: &quot;, unique(first.(values(fits))))
+println(&quot;rho, pass 1: &quot;,
+        join([@sprintf(&quot;%.1f&quot;, fits[(1, y)][2]) for y in year], &quot; &quot;))
+@printf(&quot;max |x pass 2 - x pass 1| over all cells: %.1e\n&quot;,
+        maximum(maximum(abs.(x_fit[(2, y)] - x_fit[(1, y)])) for y in year))
+@printf(&quot;R2, all %d cells, completed data vs. true: %.4f\n&quot;,
+        sum(sum.(cells)), r2(Xd, cells))
+@printf(&quot;R2, all %d cells, fitted x vs. true: %.4f\n&quot;,
+        sum(sum.(cells)), r2(Xf, cells))
+@printf(&quot;R2, %d initially missing cells, completed data (= fitted x) vs. \
+         true: %.4f\n&quot;, sum(sum.(miss)), r2(Xd, miss))
+@printf(&quot;R2, %d initially missing off-diagonal cells, completed data vs. \
+         true: %.4f\n&quot;, sum(sum.(off)), r2(Xd, off))</code></pre><p>Output:</p><pre><code class="language-text hljs">missing cells left in the completed data: 0
+fitted x: max |row sums - EX| = 2.21e+02, max |col sums - IM| = 1.41e+02
+completed data: max |row sums - EX| = 3.10e+02, max |col sums - IM| = 4.53e+02
+fitted x: min = 0.0  max |diagonal| = 0.0
+step 1 status: [&quot;converged&quot;]
+rho, pass 1: 200.1 199.7 266.2 477.8 413.1 341.9 117.6 195.8 290.2 264.4
+max |x pass 2 - x pass 1| over all cells: 4.3e-12
+R2, all 250 cells, completed data vs. true: 0.8975
+R2, all 250 cells, fitted x vs. true: 0.8825
+R2, 118 initially missing cells, completed data (= fitted x) vs. true: 0.7768
+R2, 96 initially missing off-diagonal cells, completed data vs. true: 0.6666</code></pre><p><strong>Bounds.</strong> The upper bounds are normal-approximation upper confidence limits of the fitted mean of a linear model by country and year, estimated by least squares on the observed cells (the fitted mean plus 1.95996 standard errors, <code>sqrt(2) * erfinv(0.95)</code>; t-based limits would be somewhat wider). They bound a mean, not individual flows, and serve as illustrative assumptions; negative limits become <code>NaN</code> (no upper bound), and the lower bounds are 0. They are passed as an (m·m) × 2 matrix with <code>NaN</code> sides.</p><p><strong>Fit.</strong> Every missing cell is filled, and the fitted tables respect the bounds and the exact zero diagonal.</p><ul><li>In every year, the totals, the observed cells and the bounds cannot all be met (ρ &gt; 0, recorded by the postestimation hook; the totals and the bounds alone conflict in 2019 and 2020 only): the bounds are kept, and the totals and the observed cells are fitted in least squares, so that the row and column sums deviate from <code>EX</code> and <code>IM</code>.</li><li>The completed data deviate more, because they keep the observed values, 11 of which (in seven years) lie above their caps (by up to 381.06).</li><li>In pass 2, every cell is known, and the refit reproduces the pass-1 tables cell by cell, up to rounding (the printed maximum difference); the equal values of ρ alone would not show this.</li></ul><p><strong>Accuracy.</strong> The first two R² values cover all 250 cells, observed ones included, so they do not measure the accuracy of the imputation; the completed data score higher because their observed cells are the true values. The imputation is measured over the 118 initially missing cells (0.7768), where the completed data equal the fitted x, and over the 96 initially missing off-diagonal cells (0.6666), which exclude the diagonal zeros fixed by the bounds.</p><h2 id="2-prior-cell-information-and-update"><a class="docs-heading-anchor" href="#2-prior-cell-information-and-update">2. Prior Cell Information and <code>update</code></a><a id="2-prior-cell-information-and-update-1"></a><a class="docs-heading-anchor-permalink" href="#2-prior-cell-information-and-update" title="Permalink"></a></h2><pre><code class="language-julia hljs">using TMPinvi, Random, Printf
+
+# AP (TM) 4×5 table with known row and column sums, known cells (ival) and x ≥ 0
+
+rng      = Xoshiro(9)
+
+# sample (dataset)
+m, p     = 4, 5                                       # dimensions (m × p)
+X_true   = round.(10 .* rand(rng, m, p); digits = 1)  # non-negative X_true
+X_true[rand(rng, m, p) .&lt; 0.4] .= 0.0                 # empty cells
+ival     = copy(X_true)                               # prior cell information
+ival[rand(rng, m, p) .&lt; 0.6] .= NaN                   # missing cells (NaN)
+
+# model
+result   = tmpinvi(
+               ival    = ival,                     # known cells → M, b_val
+               ibounds = (0, nothing),             # x ≥ 0, enforced exactly
+               b_row   = vec(sum(X_true; dims = 2)),
+               b_col   = vec(sum(X_true; dims = 1)),
+               update  = true                      # fill the missing cells
+           )
+# without bounds
+x_free   = tmpinvi(ival = ival, b_row = vec(sum(X_true; dims = 2)),
+                   b_col = vec(sum(X_true; dims = 1))).x
+
+# results
+println(&quot;true X:&quot;);  display(X_true)
+println(&quot;ival:&quot;);    display(ival)
+println(&quot;result.data (ival with the missing cells filled):&quot;)
+display(round.(result.data; digits = 4))
+known    = .!isnan.(ival)
+println(&quot;known cells: &quot;, count(known), &quot;  model rows: &quot;,
+        size(result.model.A, 1) - result.model.C_idx[1],
+        &quot;  cells at 0 in Step 1: &quot;, count(result.model.fixed))
+println(&quot;min(X_hat)             : &quot;, minimum(result.x))
+println(&quot;min(X_hat), unbounded  : &quot;, round(minimum(x_free); digits = 4))
+@printf(&quot;max |X_hat - X_true|   : %.2e\n&quot;, maximum(abs.(result.data .- X_true)))
+@printf(&quot;max |known - ival|     : %.2e\n&quot;,
+        maximum(abs.(result.x[known] .- ival[known])))
+@printf(&quot;max |row sums - b_row| : %.2e\n&quot;,
+        maximum(abs.(sum(result.data; dims = 2) .- sum(X_true; dims = 2))))
+@printf(&quot;max |col sums - b_col| : %.2e\n&quot;,
+        maximum(abs.(sum(result.data; dims = 1) .- sum(X_true; dims = 1))))
+@printf(&quot;status: %s / %s, rho = %.2e, replaced = %d\n&quot;,
+        result.model.status[&quot;step1&quot;], result.model.status[&quot;final&quot;],
+        result.model.rho, count(result.replaced))</code></pre><p>Output:</p><pre><code class="language-text hljs">true X:
+4×5 Matrix{Float64}:
+ 0.0  0.0  4.5  2.7  2.1
+ 0.0  2.9  0.0  0.0  6.2
+ 0.0  0.0  9.8  9.9  1.1
+ 0.0  0.0  0.0  0.0  0.0
+ival:
+4×5 Matrix{Float64}:
+ NaN    NaN      4.5  NaN    NaN
+   0.0    2.9  NaN      0.0    6.2
+   0.0    0.0    9.8    9.9  NaN
+ NaN    NaN      0.0  NaN    NaN
+result.data (ival with the missing cells filled):
+4×5 Matrix{Float64}:
+ 0.0  0.0  4.5  2.7  2.1
+ 0.0  2.9  0.0  0.0  6.2
+ 0.0  0.0  9.8  9.9  1.1
+ 0.0  0.0  0.0  0.0  0.0
+known cells: 10  model rows: 10  cells at 0 in Step 1: 3
+min(X_hat)             : 0.0
+min(X_hat), unbounded  : -0.6
+max |X_hat - X_true|   : 3.15e-14
+max |known - ival|     : 1.78e-14
+max |row sums - b_row| : 2.13e-14
+max |col sums - b_col| : 3.02e-14
+status: converged / optimal, rho = 3.87e-14, replaced = 0</code></pre><p>The 10 known cells of <code>ival</code> become 10 model rows (a row subset of the identity matrix). Without bounds, the minimum-norm estimate has negative cells (−0.6). With <code>ibounds = (0, nothing)</code>, the totals and the known cells, which are consistent, are reproduced up to rounding (ρ ≈ 0).</p><p>The 3 cells printed as &quot;cells at 0 in Step 1&quot; are the final working set of Step 1 (<code>model.fixed</code>), not the zero cells: 12 cells of the fitted table are 0.</p><p><strong>Identification.</strong> Here, the totals, the known cells and x ≥ 0 identify the table. Row 4 and column 1 sum to 0, so that x ≥ 0 fixes their five missing cells at 0; each of the other missing cells then follows in turn from a row or column total in which it is the only missing cell (rows 2 and 3, columns 2, 4 and 5). Hence <code>result.data</code>, i.e. <code>ival</code> with the 10 missing cells filled, equals the true table up to rounding. In general, recovering the true table in a simulation does not show identification (<a href="../method/#fitted-table-and-completed-data-update-replace_value-replaced">Fitted Table and Completed Data</a>).</p><h2 id="3-static-programmatic-and-callable-bounds"><a class="docs-heading-anchor" href="#3-static-programmatic-and-callable-bounds">3. Static, Programmatic and Callable Bounds</a><a id="3-static-programmatic-and-callable-bounds-1"></a><a class="docs-heading-anchor-permalink" href="#3-static-programmatic-and-callable-bounds" title="Permalink"></a></h2><pre><code class="language-julia hljs">using TMPinvi, Random, Printf
+
+# AP (TM) 4×4 table with known totals and a noisy prior for the first row
+# (ival): static, programmatic and callable bounds (ibounds)
+
+rng      = Xoshiro(3)
+
+# sample (dataset)
+m, p     = 4, 4                                    # dimensions (m × p)
+# positive X_true
+X_true   = round.(1 .+ 8 .* rand(rng, m, p); digits = 1)
+ival     = fill(NaN, m, p)
+ival[1, :] = round.(X_true[1, :] .* (0.7 .+ 0.6 .* rand(rng, p));
+                    digits = 1)                    # noisy prior
+b_row    = vec(sum(X_true; dims = 2))              # row sums (length m)
+b_col    = vec(sum(X_true; dims = 1))              # column sums (length p)
+known    = .!isnan.(ival)
+println(&quot;first row: true = &quot;, X_true[1, :], &quot;, prior = &quot;, ival[1, :],
+        &quot;, b_row[1] = &quot;, round(b_row[1]; digits = 1),
+        &quot;, sum(prior) = &quot;, round(sum(ival[1, :]); digits = 1))
+
+function report(label, result)
+    @printf(&quot;%s: rho = %.4f, fixed = %d\n&quot;, label, result.model.rho,
+            count(result.model.fixed))
+    println(&quot;    first row: &quot;, round.(result.x[1, :]; digits = 4),
+            &quot;  row sums - b_row: &quot;,
+            round.(vec(sum(result.x; dims = 2)) .- b_row; digits = 4))
+end
+
+# (a) static bounds: an (m * p) × 2 matrix, NaN = unbounded side
+lohi     = [zeros(m * p) fill(NaN, m * p)]
+res_a    = tmpinvi(ival = ival, ibounds = lohi, b_row = b_row, b_col = b_col)
+report(&quot;(a) static, x ≥ 0              &quot;, res_a)
+
+# (b) programmatic bounds: a vector filled in place by preestimation(ival)
+bounds   = Any[]
+# prior ± 1%
+build_bounds!(ival) = append!(bounds, [isnan(v) ? (0, nothing) : (0.99v, 1.01v)
+                                       for v in vec(permutedims(ival))])
+res_b    = tmpinvi(ival = ival, ibounds = bounds, preestimation = build_bounds!,
+                   b_row = b_row, b_col = b_col)
+report(&quot;(b) vector, prior ± 1%         &quot;, res_b)
+
+# (c) callable bounds: ibounds(ival) is called after preestimation()
+res_c    = tmpinvi(ival = ival,
+                   ibounds = v -&gt; [isnan(x) ? (0, nothing) : (x, x)  # fixed
+                                   for x in vec(permutedims(v))],
+                   b_row = b_row, b_col = b_col)
+report(&quot;(c) callable, prior cells fixed&quot;, res_c)
+println(&quot;    prior cells reproduced exactly: &quot;,
+        all(res_c.x[known] .== ival[known]))</code></pre><p>Output:</p><pre><code class="language-text hljs">first row: true = [7.0, 4.7, 7.3, 6.8], prior = [9.1, 3.8, 6.4, 5.5], b_row[1] = 25.8, sum(prior) = 24.8
+(a) static, x ≥ 0              : rho = 0.4529, fixed = 0
+    first row: [9.3051, 4.0051, 6.6051, 5.7051]  row sums - b_row: [-0.1795, 0.0256, 0.0256, 0.0256]
+(b) vector, prior ± 1%         : rho = 0.8143, fixed = 4
+    first row: [9.191, 3.838, 6.464, 5.555]  row sums - b_row: [-0.752, 0.1074, 0.1074, 0.1074]
+(c) callable, prior cells fixed: rho = 1.0690, fixed = 4
+    first row: [9.1, 3.8, 6.4, 5.5]  row sums - b_row: [-1.0, 0.1429, 0.1429, 0.1429]
+    prior cells reproduced exactly: true</code></pre><p>The prior values of the first row sum to 24.8, whereas the row total is 25.8, so that the known values and the totals are inconsistent.</p><ul><li><strong>(a)</strong> With x ≥ 0 only (a matrix with <code>NaN</code> upper bounds), the prior cells are least-squares rows like the totals and are traded off against them (ρ = 0.4529).</li><li><strong>(b)</strong> The vector <code>bounds</code> is filled in place by <code>preestimation()</code> with a band of ±1% around the prior values and passed as <code>ibounds</code>, which is read after the hook. The four cells end at the upper ends of their bands (<code>fixed</code> = 4), and ρ = 0.8143.</li><li><strong>(c)</strong> The function <code>ibounds(ival)</code> fixes the prior cells through low = high: they are reproduced exactly, and the misfit is carried by the totals alone (ρ = 1.0690, the first row sum falls short of its total by 1.0).</li></ul><h2 id="4-pre-and-post-estimation-hooks"><a class="docs-heading-anchor" href="#4-pre-and-post-estimation-hooks">4. Pre- and Post-Estimation Hooks</a><a id="4-pre-and-post-estimation-hooks-1"></a><a class="docs-heading-anchor-permalink" href="#4-pre-and-post-estimation-hooks" title="Permalink"></a></h2><pre><code class="language-julia hljs">using TMPinvi, Random, Printf
+
+# Three 5×5 tables with incomplete prior information (ival), estimated in a
+# loop: the hooks log the share of missing cells and the outcome of each CLSP
+# fit
+
+rng      = Xoshiro(42)
+log      = Dict{Symbol, Any}[]
+
+pre(ival)   = push!(log, Dict{Symbol, Any}(:missing =&gt; count(isnan, ival) /
+                                                       length(ival)))
+
+post(model) = merge!(log[end], Dict(:step1 =&gt; model.status[&quot;step1&quot;],
+                                    :final =&gt; model.status[&quot;final&quot;],
+                                    :solver =&gt; model.status[&quot;solver&quot;],
+                                    :rho =&gt; model.rho,
+                                    :residual =&gt; model.residual,
+                                    :fixed =&gt; count(model.fixed)))
+
+local result
+for t in 0:2
+    X_true = 5 .* rand(rng, 5, 5) .* (rand(rng, 5, 5) .&gt; 0.3)
+    ival   = ifelse.(rand(rng, 5, 5) .&lt; 0.4, X_true, NaN)
+    # b_col is scaled by 1 + 0.02t: inconsistent totals for t &gt; 0
+    global result = tmpinvi(ival = ival, ibounds = (0, nothing),
+                            preestimation = pre, postestimation = post,
+                            update = true,
+                            b_row = vec(sum(X_true; dims = 2)),
+                            b_col = vec(sum(X_true; dims = 1)) .* (1 + 0.02t))
+end
+
+for (t, e) in enumerate(log)
+    @printf(&quot;t = %d: missing = %.2f, step1 = %s, final = %s (%s), \
+             rho = %.4f, residual = %.4f, fixed = %d\n&quot;,
+            t - 1, e[:missing], e[:step1], e[:final], e[:solver], e[:rho],
+            e[:residual], e[:fixed])
+end
+display(summary(result))</code></pre><p>Output:</p><pre><code class="language-text hljs">t = 0: missing = 0.56, step1 = converged, final = optimal (OSQP), rho = 0.0000, residual = 0.0000, fixed = 3
+t = 1: missing = 0.52, step1 = converged, final = optimal (OSQP), rho = 0.2261, residual = 0.2261, fixed = 2
+t = 2: missing = 0.48, step1 = converged, final = optimal (OSQP), rho = 0.6177, residual = 0.6177, fixed = 2
+Estimator Configuration:
+  Generalized inverse:   Moore-Penrose
+  Iterations (r):                    1
+  Tolerance:                 1.490e-08
+  Final correction:               true
+  Regularization (α):           1.0000
+  Bounds (x):                 [0, inf]
+  Slack sign (S ≥ 0):            false
+  Column scaling:                false
+  Fixed variables:                   2
+
+Numerical Stability:
+  kappaC:                       1.4142
+  kappaB:                       1.0802
+  kappaA:                      10.9030
+  rank:                             22
+
+Goodness of Fit:
+  r2_partial:                   1.0000
+  nrmse:                        0.0240
+  nrmse_partial:             1.006e-15
+  z_lower:        min= 0.000e+00  max=    4.0834  mean=    1.6226  sd=    1.5505
+  z_upper:        min= 0.000e+00  max=    5.9438  mean=    2.3619  sd=    2.2569
+  x_lower:        min= 0.000e+00  max=    4.0834  mean=    1.6226  sd=    1.5505
+  x_upper:        min= 0.000e+00  max=    5.9438  mean=    2.3619  sd=    2.2569
+  y_lower:        min=       NaN  max=       NaN  mean=       NaN  sd=       NaN
+  y_upper:        min=       NaN  max=       NaN  mean=       NaN  sd=       NaN</code></pre><p>The preestimation hook records the share of missing cells of each table, and the postestimation hook the outcome of each CLSP fit: the status of both steps and the solver of Step 2 (OSQP here; <em>&quot;none (anchor feasible)&quot;</em> when the unbounded anchor already satisfies the bounds, so that no solver is needed), ρ, the residual and the size of the final working set of Step 1 (<code>fixed</code>).</p><p>The first table is consistent (ρ ≈ 0); the column totals of the second and third tables are scaled by 1.02 and 1.04, so that ρ &gt; 0. <code>summary()</code> returns the configuration and the diagnostics of the last fit: the known cells are reproduced (<code>r2_partial</code> = 1, <code>nrmse_partial</code> ≈ 0), and the misfit is carried by the totals.</p><h2 id="5-replace_value-replaced-and-update"><a class="docs-heading-anchor" href="#5-replace_value-replaced-and-update">5. <code>replace_value</code>, <code>replaced</code> and <code>update</code></a><a id="5-replace_value-replaced-and-update-1"></a><a class="docs-heading-anchor-permalink" href="#5-replace_value-replaced-and-update" title="Permalink"></a></h2><pre><code class="language-julia hljs">using TMPinvi
+
+# AP (TM) 3×3 symmetric table with an asymmetric cell-specific bound and a
+# known cell: replace_value, replaced and update
+
+X_true   = [0.0 2.0 1.0;
+            2.0 0.0 3.0;
+            1.0 3.0 0.0]
+ival     = fill(NaN, 3, 3)
+ival[2, 1] = 2.0                                # a known cell (x_21)
+lohi     = Any[(0, nothing) for _ in 1:9]       # x ≥ 0
+lohi[2]  = (0, 0.1)                             # x_12 ≤ 0.1, but not x_21
+local result
+for replace_value in (NaN, nothing)
+    global result = tmpinvi(ival = ival, ibounds = lohi, update = true,
+                            symmetric = true, replace_value = replace_value,
+                            b_row = vec(sum(X_true; dims = 2)),
+                            b_col = vec(sum(X_true; dims = 1)))
+    rc   = sort(Tuple.(findall(result.replaced)))  # replaced cells
+    println(&quot;replace_value = &quot;, replace_value, &quot;: replaced cells = &quot;,
+            isempty(rc) ? &quot;none&quot; : join(string.(rc), &quot; &quot;))
+    println(&quot;result.x:&quot;);    display(round.(result.x;    digits = 4))
+    println(&quot;result.data:&quot;); display(round.(result.data; digits = 4))
+end
+println(&quot;CLSP estimate before the symmetrization (x_12 ≤ 0.1 holds):&quot;)
+display(round.(result.model.x; digits = 4))</code></pre><p>Output:</p><pre><code class="language-text hljs">replace_value = NaN: replaced cells = (1, 2) (2, 1)
+result.x:
+3×3 Matrix{Float64}:
+   0.8933  NaN       1.0567
+ NaN         2.2267  1.7233
+   1.0567    1.7233  1.22
+result.data:
+3×3 Matrix{Float64}:
+ 0.8933  NaN       1.0567
+ 2.0       2.2267  1.7233
+ 1.0567    1.7233  1.22
+replace_value = nothing: replaced cells = none
+result.x:
+3×3 Matrix{Float64}:
+ 0.8933  1.05    1.0567
+ 1.05    2.2267  1.7233
+ 1.0567  1.7233  1.22
+result.data:
+3×3 Matrix{Float64}:
+ 0.8933  1.05    1.0567
+ 2.0     2.2267  1.7233
+ 1.0567  1.7233  1.22
+CLSP estimate before the symmetrization (x_12 ≤ 0.1 holds):
+3×3 Matrix{Float64}:
+ 0.8933  0.1     2.0067
+ 2.0     2.2267  0.7733
+ 0.1067  2.6733  1.22</code></pre><p>The bound x_12 ≤ 0.1 holds in the CLSP estimate (<code>result.model.x</code>), but not after the symmetrization, since the mirror cell x_21 is not bounded: the average 1.05 violates the bound.</p><ul><li>With the default <code>replace_value = NaN</code>, both cells are replaced in <code>result.x</code> and marked in <code>result.replaced</code>. In <code>result.data</code>, only the missing cell x_12 carries the replacement, while the known cell x_21 keeps its value 2 from <code>ival</code>.</li><li>With <code>replace_value = nothing</code>, the symmetric estimate is kept, and <code>result.data</code> is not symmetric, since the known cell keeps its prior value.</li></ul><p>Symmetric bounds (equal bounds for x_12 and x_21) avoid the conflict.</p><h2 id="6-reduced-block-wise-models"><a class="docs-heading-anchor" href="#6-reduced-block-wise-models">6. Reduced (Block-Wise) Models</a><a id="6-reduced-block-wise-models-1"></a><a class="docs-heading-anchor-permalink" href="#6-reduced-block-wise-models" title="Permalink"></a></h2><pre><code class="language-julia hljs">using TMPinvi, LinearAlgebra, Random, Printf
+
+# AP (TM) 12×12 trade matrix with a zero diagonal and 30% of known cells (ival),
+# estimated as reduced models of (7, 7), i.e. 2×2 blocks of 6×6 cells
+
+rng      = Xoshiro(123456789)
+
+# sample (dataset)
+m, p     = 12, 12                                        # dimensions (m × p)
+X_true   = abs.(randn(rng, m, p)) .* (1 .- I(m))         # zero diagonal
+ival     = ifelse.(rand(rng, m, p) .&lt; 0.3, X_true, NaN)  # 30% known cells
+
+# model
+blocks   = Dict{Int, Any}()
+result   = tmpinvi(
+               ival = ival, ibounds = (0, nothing), update = true,
+               postestimation = (model, i) -&gt;      # called for each block i
+                   (blocks[i] = (size(model.x), model.status[&quot;step1&quot;],
+                                 model.residual)),
+               b_row = vec(sum(X_true; dims = 2)),
+               b_col = vec(sum(X_true; dims = 1)),
+               zero_diagonal = &quot;exact&quot;,            # x_kk = 0 via bounds
+               reduced = (7, 7)                    # reduced models of (7, 7)
+           )
+
+# results
+for i in sort(collect(keys(blocks)))               # last sweep
+    d, s, r = blocks[i]
+    @printf(&quot;block %d: dim = (%d, %d), step1 = %s, residual = %.1e\n&quot;,
+            i, d..., s, r)
+end
+known    = .!isnan.(ival)
+println(&quot;full: &quot;, result.full, &quot;  sweeps: &quot;, result.sweeps, &quot;  converged: &quot;,
+        result.converged)
+@printf(&quot;check: change = %.1e, residual = %.1e (units of the tolerance)\n&quot;,
+        result.check.change, result.check.residual)
+println(&quot;min(X_hat) = &quot;, minimum(result.x), &quot;  max |diag(X_hat)| = &quot;,
+        maximum(abs.(diag(result.x))))
+@printf(&quot;max |known - ival|: %.2e\n&quot;,
+        maximum(abs.(result.x[known] .- ival[known])))
+@printf(&quot;max |row sums - b_row|: %.1e\n&quot;,
+        maximum(abs.(sum(result.x; dims = 2) .- sum(X_true; dims = 2))))
+s1       = summary(result, 1)
+println(&quot;summary(result, 1): n_fixed = &quot;, s1[&quot;n_fixed&quot;], &quot;, rank = &quot;,
+        s1[&quot;rank&quot;])
+
+full     = tmpinvi(ival = ival, ibounds = (0, nothing), zero_diagonal = &quot;exact&quot;,
+                   b_row = vec(sum(X_true; dims = 2)),
+                   b_col = vec(sum(X_true; dims = 1)))
+@printf(&quot;full model: max |row sums - b_row| = %.1e\n&quot;,
+        maximum(abs.(sum(full.x; dims = 2) .- sum(X_true; dims = 2))))
+@printf(&quot;max |X_hat - X_full|: %.4f\n&quot;, maximum(abs.(result.x .- full.x)))</code></pre><p>Output:</p><pre><code class="language-text hljs">block 1: dim = (6, 6), step1 = converged, residual = 1.2e-14
+block 2: dim = (6, 6), step1 = converged, residual = 1.2e-14
+block 3: dim = (6, 6), step1 = converged, residual = 1.0e-14
+block 4: dim = (6, 6), step1 = converged, residual = 1.6e-14
+full: false  sweeps: 3  converged: true
+check: change = 2.1e-08, residual = 5.2e-09 (units of the tolerance)
+min(X_hat) = 0.0  max |diag(X_hat)| = 0.0
+max |known - ival|: 2.44e-15
+max |row sums - b_row|: 7.1e-15
+summary(result, 1): n_fixed = 6, rank = 20
+full model: max |row sums - b_row| = 1.2e-14
+max |X_hat - X_full|: 0.4162</code></pre><p>With <code>reduced = (7, 7)</code>, the 12 × 12 table is estimated as 4 blocks of 6 × 6 cells by block-coordinate sweeps (TMPinv.jl 1.0.0). In each sweep, every block is fitted by CLSP with the other blocks fixed, and the sweeps stop when the change of every cell is within <code>tolerance</code> of its own scale (here, after 3 sweeps, <code>result.sweeps</code>). <code>result.converged</code> and <code>result.check</code> report that they settled (<code>change</code> ≤ 1) and that the totals and the known cells are met (<code>residual</code> ≤ 1), both in units of their tolerances. The postestimation hook is called once per block of the last sweep, with the block model and its index.</p><p>Every block fit converged with a residual below 10⁻¹³, the bounds (x ≥ 0 and the exact zero diagonal) hold, and both the known cells of <code>ival</code> and the totals are reproduced up to rounding; <code>summary(result, 1)</code> returns the summary of the first block. The estimate is a least-squares fit of the full problem, but not the minimum-norm one selected by the full model, so that it differs from the full-model estimate (here, by up to 0.42 per cell). Use the reduced model when the full model is too large (see <a href="../troubleshooting/#limitations">Limitations</a>).</p></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="../method/">« How TMPinvi Works</a><a class="docs-footer-nextpage" href="../reference/">User Reference »</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Monday 14 December 2026 08:58">Monday 14 December 2026</span>. Using Julia version 1.13.5.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
